@@ -1,10 +1,4 @@
-# -*- coding: utf-8 -*-
-"""Aplikasi Streamlit - Prediksi Tingkat Stres Pelajar dan Mahasiswa
-Memakai tiga model hasil kode Python (sel 16):
-  - model_decision_tree.pkl, model_knn.pkl, model_mlp.pkl : pipeline + model
-  - hasil_evaluasi.csv    : tabel evaluasi tiga algoritma (sel 13)
-Jalankan: streamlit run app.py
-"""
+
 from pathlib import Path
 
 import joblib
